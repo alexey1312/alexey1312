@@ -1,12 +1,12 @@
 {
   "created_at": "2018-02-17T16:53:14Z",
   "followers": 50,
-  "prs": 521,
-  "prs_merged": 440,
+  "prs": 541,
+  "prs_merged": 462,
   "repo_count": 38,
   "stars": 69,
   "languages": {
-    "Swift": 10290886,
+    "Swift": 11293298,
     "Python": 2840344,
     "Shell": 333395,
     "HTML": 159420,
@@ -25,14 +25,14 @@
     "Objective-C": 825
   },
   "year": 2026,
-  "contributions_year": 6602,
-  "contributions_all": 27351,
-  "streak_current": 3,
+  "contributions_year": 6732,
+  "contributions_all": 27481,
+  "streak_current": 7,
   "streak_longest": 80,
   "highlight": {
     "rank": 1,
     "commits": 96,
     "of": 17
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-05"
 }
