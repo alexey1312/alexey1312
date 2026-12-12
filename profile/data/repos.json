@@ -2,9 +2,9 @@
   "DesignPipe/exfig": {
     "stars": 10,
     "release": {
-      "tag": "v3.6.2",
-      "date": "2026-07-30",
-      "url": "https://github.com/DesignPipe/exfig/releases/tag/v3.6.2"
+      "tag": "v3.7.0",
+      "date": "2026-12-10",
+      "url": "https://github.com/DesignPipe/exfig/releases/tag/v3.7.0"
     },
     "own": false,
     "archived": false
@@ -310,7 +310,7 @@
     "archived": false
   },
   "ldomaradzki/xcsift": {
-    "stars": 530,
+    "stars": 532,
     "release": {
       "tag": "v1.7.5",
       "date": "2026-11-11",
