@@ -2,9 +2,9 @@
   "DesignPipe/exfig": {
     "stars": 10,
     "release": {
-      "tag": "v3.7.0",
-      "date": "2026-12-10",
-      "url": "https://github.com/DesignPipe/exfig/releases/tag/v3.7.0"
+      "tag": "v4.1.0",
+      "date": "2026-12-22",
+      "url": "https://github.com/DesignPipe/exfig/releases/tag/v4.1.0"
     },
     "own": false,
     "archived": false
@@ -296,9 +296,9 @@
   "alexey1312/swift-resvg": {
     "stars": 2,
     "release": {
-      "tag": "v0.45.1-swift.15",
-      "date": "2026-02-23",
-      "url": "https://github.com/alexey1312/swift-resvg/releases/tag/v0.45.1-swift.15"
+      "tag": "v0.51.0",
+      "date": "2026-12-22",
+      "url": "https://github.com/alexey1312/swift-resvg/releases/tag/v0.51.0"
     },
     "own": true,
     "archived": false
@@ -312,9 +312,9 @@
   "ldomaradzki/xcsift": {
     "stars": 536,
     "release": {
-      "tag": "v1.7.6",
-      "date": "2026-12-13",
-      "url": "https://github.com/ldomaradzki/xcsift/releases/tag/v1.7.6"
+      "tag": "v1.7.7",
+      "date": "2026-12-22",
+      "url": "https://github.com/ldomaradzki/xcsift/releases/tag/v1.7.7"
     },
     "own": false,
     "archived": false
