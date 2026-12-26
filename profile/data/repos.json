@@ -161,6 +161,16 @@
     "own": true,
     "archived": true
   },
+  "alexey1312/bambuddy-swift": {
+    "stars": 0,
+    "release": {
+      "tag": "v0.15.0",
+      "date": "2026-12-25",
+      "url": "https://github.com/alexey1312/bambuddy-swift/releases/tag/v0.15.0"
+    },
+    "own": true,
+    "archived": false
+  },
   "alexey1312/baton": {
     "stars": 2,
     "release": {
@@ -256,9 +266,9 @@
   "alexey1312/reachy-mini-swift": {
     "stars": 6,
     "release": {
-      "tag": "0.8.1",
-      "date": "2026-12-14",
-      "url": "https://github.com/alexey1312/reachy-mini-swift/releases/tag/0.8.1"
+      "tag": "0.8.2",
+      "date": "2026-12-25",
+      "url": "https://github.com/alexey1312/reachy-mini-swift/releases/tag/0.8.2"
     },
     "own": true,
     "archived": false
