@@ -143,6 +143,16 @@
     "own": true,
     "archived": false
   },
+  "alexey1312/Walkable-Core-Agent-Skill": {
+    "stars": 0,
+    "release": {
+      "tag": "v1.0.0",
+      "date": "2026-12-29",
+      "url": "https://github.com/alexey1312/Walkable-Core-Agent-Skill/releases/tag/v1.0.0"
+    },
+    "own": true,
+    "archived": false
+  },
   "alexey1312/agents-plugins": {
     "stars": 0,
     "release": null,
@@ -266,9 +276,9 @@
   "alexey1312/reachy-mini-swift": {
     "stars": 6,
     "release": {
-      "tag": "0.8.2",
-      "date": "2026-12-25",
-      "url": "https://github.com/alexey1312/reachy-mini-swift/releases/tag/0.8.2"
+      "tag": "0.8.4",
+      "date": "2026-12-30",
+      "url": "https://github.com/alexey1312/reachy-mini-swift/releases/tag/0.8.4"
     },
     "own": true,
     "archived": false
@@ -326,7 +336,7 @@
     "archived": false
   },
   "ldomaradzki/xcsift": {
-    "stars": 536,
+    "stars": 537,
     "release": {
       "tag": "v1.7.7",
       "date": "2026-12-22",
